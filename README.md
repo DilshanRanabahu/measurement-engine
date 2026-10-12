@@ -291,6 +291,23 @@ pixels-per-millimetre:
 
 ## Architecture
 
+The two blue classes are the heart of the package: `BaseGarment` holds the steps
+every garment follows, and `Trousers` is the first garment. The detection engine
+objects are passed in, and every garment returns the same `MeasurementResult`.
+
+<img src="diagram.png" width="900" alt="Class diagram of the Measurement Engine">
+
+How to read the lines:
+
+- A solid line with a hollow arrow means "is a kind of": `Trousers` is a kind of
+  `BaseGarment`. The dashed version marks `Tshirts` and `Jackets`, which are not
+  built yet and show where new garments plug in.
+- A hollow diamond means "is given": the detection engine objects are created
+  outside and passed to `Trousers`.
+- A dashed arrow means "uses" or "creates".
+
+The files:
+
 ```
 measurement_engine/
 ├── __init__.py        public names: load_config, build_garment, MeasurementResult, Trousers

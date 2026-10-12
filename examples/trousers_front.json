@@ -1,7 +1,7 @@
 {
   "garment": "trousers",
   "view": "front",
-  "images": "C:/Users/DilshanR/Desktop/Thullex/scanner-app/tests/test_data/trouser/preprocessed_image_front.jpg",
+  "images": "C:/Users/DilshanR/Desktop/Thullex/scanner-app/data/debug/latest_image.jpg",
   "detectors": {
     "crotch": {
       "task": "pose",

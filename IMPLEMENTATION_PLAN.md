@@ -31,7 +31,7 @@ Decisions already made by you:
 measurement-engine/
 ├── pyproject.toml
 ├── README.md
-├── diagram.jpg
+├── diagram.png
 ├── examples/
 │   ├── trousers_example.py
 │   ├── trousers_front.json
