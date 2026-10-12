@@ -1,0 +1,35 @@
+{
+  "run": {
+    "conf_threshold": 0.5,
+    "device": "auto",
+    "annotated_image": true,
+    "save_results": true,
+    "output_dir": "results"
+  },
+  "detector": {
+    "lib": "yolo",
+    "model_name": null,
+    "model_kwargs": {}
+  },
+  "garments": {
+    "trousers": {
+      "segment_thresh": 2.0,
+      "settings": {
+        "waist_drop_px": 0,
+        "high_hip_drop_px": 308,
+        "hip_drop_px": 616,
+        "thigh_drop_px": 78,
+        "mid_thigh_drop_px": 548,
+        "knee_drop_px": 1047,
+        "hem_lift_px": 15
+      },
+      "annotation": {
+        "max_width": 768,
+        "watermark": true,
+        "label_text_size": 0.75,
+        "fixed_tip_size": 11,
+        "arrow_thickness": 3
+      }
+    }
+  }
+}

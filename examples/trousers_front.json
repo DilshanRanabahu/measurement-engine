@@ -1,0 +1,19 @@
+{
+  "garment": "trousers",
+  "view": "front",
+  "images": "C:/Users/DilshanR/Desktop/Thullex/scanner-app/tests/test_data/trouser/preprocessed_image_front.jpg",
+  "detectors": {
+    "crotch": {
+      "task": "pose",
+      "lib": "yolo",
+      "weights_path": "C:/Users/DilshanR/Desktop/Thullex/scanner-app/models/models_crotch/version_4.0/last.pt"
+    },
+    "beltline": {
+      "task": "segment",
+      "lib": "rfdetr",
+      "model_name": "RFDETRSegNano",
+      "weights_path": "C:/Users/DilshanR/Desktop/Thullex/scanner-app/models/models_beltline/version_1.0/last.pth"
+    }
+  },
+  "output_dir": "C:/Users/DilshanR/Desktop/Thullex/measurement-engine/results"
+}

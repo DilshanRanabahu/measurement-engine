@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "measurement-engine"
+version = "0.1.0"
+description = "Garment measurement keypoints and an annotated image, from detection engine results."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "detection-engine",
+    "opencv-python",
+    "numpy",
+    "scipy",
+]
+
+# Creates the `measurement-engine` command, the same as `python -m measurement_engine`.
+[project.scripts]
+measurement-engine = "measurement_engine.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["measurement_engine*"]
+
+# Ship the example settings file and the watermark logo with the code.
+[tool.setuptools.package-data]
+measurement_engine = ["*.json", "assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
